@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:blasting",
+  "conditions": [
+    {
+      "type": "forge:false"
+    }
+  ],
+  "ingredient": {
+    "item": "minecraft:stone"
+  },
+  "result": "minecraft:stone",
+  "experience": 0,
+  "cookingtime": 100
+}
